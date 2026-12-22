@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Environment & secrets
+.env
+
+# Models & datasets (too large for git; train locally)
+ai_models/
+*.h5
+*.pkl
+*.joblib
+*.keras
+*.pt
+*.onnx
+datasets/
+data/
+
+# Uploads & generated reports
+uploads/
+*.pdf
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
